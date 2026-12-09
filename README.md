@@ -77,7 +77,7 @@
 ### 🛠 Tech Stack
 
 - **Testing & Automation:** Playwright (E2E/API), Cypress (E2E), Appium (mobile E2E), Selenium, Postman/Newman (API), k6 (Performance), xUnit, Gherkin, Manual Testing
-- **Languages:** C#, TypeScript, JavaScript, Java, Python
+- **Languages:** C#, TypeScript, JavaScript, Python
 - **Backend & Data:** .NET, ASP.NET Core, EF Core, PostgreSQL, MySQL, Node.js
 - **Frontend:** React, Vite
 - **DevOps & Tools:** GitHub Actions (CI/CD), Docker / Docker Compose, Git, Jira, Figma
